@@ -1,164 +1,186 @@
 # 🛡️ Road to LGMS Internship
 
-This repository documents my cybersecurity learning journey and preparation for a future internship opportunity at LGMS Berhad.
+This repository documents my cybersecurity learning journey and preparation for a future **Web Application Penetration Testing Internship at LGMS Berhad**, targeted for **May 2027**.
+
+My current learning strategy is to build strong technical foundations while focusing deeply on three important web application security vulnerabilities:
+
+1. **SQL Injection (SQLi)**
+2. **Access Control Vulnerabilities**
+3. **Authentication Vulnerabilities**
+
+> Learning cybersecurity one step at a time.
 
 ---
 
-# 🚀 Objective
+## 🚀 Objective
 
-To build a strong foundation in:
+To develop practical skills in:
 
 - Web Application Security
-- Networking
-- Linux Administration
-- SQL & Databases
-- API Security
-- Penetration Testing Fundamentals
-- Technical Documentation
+- HTTP/HTTPS & Networking Fundamentals
+- Linux Fundamentals
+- SQL & Database Security
+- Burp Suite
+- Web Application Penetration Testing
+- Security Testing Methodologies
+- Technical Documentation & Vulnerability Reporting
 
-and continuously improve my practical skills through labs, notes, and hands-on practice.
-
----
-
-# 📅 Current Learning Phase
-
-## 🌐 Networking & Web Fundamentals
-
-- Understanding HTTP/HTTPS
-- Learning the Request/Response lifecycle
-- Studying Cookies, Sessions, and Authentication
-- Reviewing Networking fundamentals (CCNA concepts)
-- Understanding DNS, TCP/IP, Ports, and Protocols
-- Learning how browsers communicate with servers
+My goal is to understand vulnerabilities, identify them in authorized testing environments, demonstrate their impact safely, and recommend appropriate security fixes.
 
 ---
 
-## 🐧 Linux Fundamentals
-1.Linux File System Structure
-2.File & Directory Management
-3.Permissions & Ownership (شامل SUID/SGID, ACLs)
-4.Users & Groups
-5.Process Management (شامل /proc, lsof, strace)
-6.Systemd & Services
-7.Cron & Scheduled Tasks
-8.Package Management (APT)
-9.Networking Commands
-10.SSH Fundamentals (شامل الـ hardening)
-11.Log Analysis (بأسماء ملفات وأدوات محددة)
-12.Environment Variables & PATH
-13.Bash Scripting
+## 📅 Current Learning Phase
 
----
+### 🌐 1. Networking & Web Fundamentals
 
-## 🗂️ Git & GitHub Fundamentals
+- Understanding HTTP & HTTPS
+- HTTP Request & Response Lifecycle
+- HTTP Methods: GET, POST, PUT, DELETE
+- HTTP Headers & Status Codes
+- Cookies & Sessions
+- Authentication vs. Authorization
+- DNS, TCP/IP, Ports & Protocols
+- Basic Networking Concepts (CCNA Review)
+- Understanding Browser–Server Communication
+
+### 🐧 2. Linux Fundamentals
+
+- Linux File System Structure
+- File & Directory Management
+- Basic Linux Commands
+- File Permissions & Ownership
+- Users & Groups
+- Basic Process Management
+- Package Management (APT)
+- Linux Networking Commands
+- SSH Fundamentals
+- Basic Log Analysis
+- Basic Bash Scripting
+
+### 🗂️ 3. Git & GitHub Fundamentals
 
 - Git Basics
 - Git Clone
-- Git Commit
+- Git Add & Commit
 - Git Push & Pull
-- Branching Concepts
-- Repository Management
+- Basic Branching
+- GitHub Repository Management
 - Markdown Documentation
-- Portfolio Building
+- Cybersecurity Portfolio Building
 
----
+### 💾 4. SQL & Database Fundamentals
 
-## 💾 SQL & Database Security
-
-- Practicing SQL Queries
+- Understanding Relational Databases
+- SQL SELECT Statements
+- SQL WHERE Conditions
+- SQL INSERT, UPDATE & DELETE
+- SQL JOIN Operations
+- SQL UNION Operator
 - Database Relationships
-- Filtering & Searching Data
-- Understanding Database-Driven Authentication
-- Learning SQL Injection Fundamentals
+- Understanding Database Authentication
+- Parameterized Queries
+- SQL Injection Fundamentals
 - Secure Database Interaction
-- Database Security Best Practices
 
 ---
 
-# 🔐 Web Security Topics
+## 🔐 5. Web Application Security — Main Focus
 
-## Core Web Security
+My primary security learning focuses on three vulnerability categories.
 
-- HTTP & HTTPS Fundamentals
-- Request & Response Analysis
-- Authentication & Session Management
-- Cookies & Tokens
-- Input Validation & Filtering
-- Secure Coding Basics
-- Web Application Reconnaissance
-- Basic Linux for Web Security
-- Networking for Web Pentesting
+### 🎯 A. SQL Injection (SQLi)
+
+**Learning Topics**
+
+- Understanding SQL Injection
+- How SQL Queries Work in Web Applications
+- SQL Injection Entry Points
+- Error-Based SQL Injection
+- UNION-Based SQL Injection
+- Blind SQL Injection
+- Boolean-Based SQL Injection
+- Time-Based SQL Injection
+- SQL Injection in Login Forms
+- SQL Injection Detection with Burp Suite
+- SQL Injection Prevention & Parameterized Queries
+
+**Practical Goal**
+
+- Complete 10–15 PortSwigger SQL Injection Labs
+- Practice SQL Injection Testing Using Burp Suite
+- Understand Root Causes & Remediation
+- Write a SQL Injection Vulnerability Report
+
+### 🔒 B. Access Control Vulnerabilities
+
+**Learning Topics**
+
+- Authentication vs. Authorization
+- Understanding Access Control
+- Vertical Privilege Escalation
+- Horizontal Privilege Escalation
+- Insecure Direct Object References (IDOR)
+- Missing Authorization Checks
+- Role-Based Access Control (RBAC)
+- Parameter Manipulation
+- URL-Based Access Control Issues
+- Testing Access Control Using Burp Suite
+- Access Control Prevention & Remediation
+
+**Practical Goal**
+
+- Complete 10–15 PortSwigger Access Control Labs
+- Practice Testing User Roles & Permissions
+- Understand IDOR and Privilege Escalation
+- Write an Access Control Vulnerability Report
+
+### 🔑 C. Authentication Vulnerabilities
+
+**Learning Topics**
+
+- Understanding Web Authentication
+- Login Mechanisms
+- Password-Based Authentication
+- Username Enumeration
+- Weak Password Policies
+- Brute-Force Protection
+- Authentication Bypass
+- Multi-Factor Authentication (MFA) Fundamentals
+- Cookies & Session Management
+- Session Fixation & Session Hijacking Concepts
+- Password Reset Vulnerabilities
+- Testing Authentication Using Burp Suite
+- Secure Authentication Practices
+
+**Practical Goal**
+
+- Complete 10–15 PortSwigger Authentication Labs
+- Practice Login and Session Security Testing
+- Understand Authentication Bypass
+- Write an Authentication Vulnerability Report
 
 ---
 
-## OWASP Top 10
+## 🛠️ 6. Tools & Platforms
 
-- Broken Access Control
-- Cryptographic Failures
-- Injection
-- Insecure Design
-- Security Misconfiguration
-- Vulnerable Components
-- Authentication Failures
-- Software & Data Integrity Failures
-- Logging & Monitoring Failures
-- Server-Side Request Forgery (SSRF)
+### Security Tools
 
----
+- **Burp Suite**
+  - Proxy
+  - HTTP History
+  - Repeater
+  - Intruder
+  - Decoder
+  - Comparer
+- **Wireshark** — Basic Packet Analysis
+- **Nmap** — Basic Network Scanning
 
-## Common Web Vulnerabilities
+### Learning Platforms
 
-- SQL Injection (SQLi)
-- Cross-Site Scripting (XSS)
-- Cross-Site Request Forgery (CSRF)
-- Access Control Vulnerabilities
-- Authentication Vulnerabilities
-- Session Management Issues
-- File Upload Vulnerabilities
-- Directory Traversal
-- Information Disclosure
-
----
-
-## API Security Fundamentals
-
-- REST APIs
-- JSON Fundamentals
-- API Authentication
-- API Authorization
-- JWT (JSON Web Tokens)
-- API Testing with Burp Suite
-- OWASP API Top 10
-- Common API Vulnerabilities
-
----
-
-# 🔍 Reconnaissance & Information Gathering
-
-- Technology Fingerprinting
-- Content Discovery
-- Directory Enumeration
-- Parameter Discovery
-- Subdomain Enumeration
-- Understanding Attack Surface
-- Web Application Mapping
-
----
-
-# 🛠️ Tools & Platforms
-
-## Security Tools
-
-- Burp Suite
-- Wireshark
-- Nmap
-
-## Learning Platforms
-
+- PortSwigger Web Security Academy
 - TryHackMe
-- PortSwigger Academy
 
-## Development & Documentation
+### Development & Documentation
 
 - GitHub
 - Markdown
@@ -166,141 +188,206 @@ and continuously improve my practical skills through labs, notes, and hands-on p
 
 ---
 
-# 🧪 Practical Learning & Labs
+## 🧪 7. Practical Learning & Labs
 
-- Hands-on Learning Labs
-- TryHackMe Web Fundamentals Labs
-- PortSwigger Academy Labs
-- Packet Analysis Exercises
-- HTTP Request Analysis
+My practical learning focuses on applying cybersecurity concepts in legal and authorized training environments.
+
+### Hands-On Practice
+
+- HTTP Request & Response Analysis
+- Burp Suite Proxy & Repeater Practice
+- SQL Query Exercises
+- SQL Injection Labs
+- Access Control Testing Labs
 - Authentication Testing Labs
-- SQL Practice Labs
-- API Security Labs
-- Vulnerability Walkthroughs
-- Personal Research Projects
+- Session Management Testing
+- Basic Network Analysis
+- Vulnerability Identification
+- Vulnerability Reporting
+
+### Practical Targets Before May 2027
+
+- Complete 10–15 SQL Injection Labs
+- Complete 10–15 Access Control Labs
+- Complete 10–15 Authentication Labs
+- Complete at least 3 Professional Vulnerability Reports
+- Develop a Documented GitHub Cybersecurity Portfolio
 
 ---
 
-# 📝 Technical Documentation
+## 📝 8. Technical Documentation
 
-- Technical Note Taking
+Learning how to create professional penetration testing documentation.
+
+- Technical Notes
 - Lab Documentation
 - Vulnerability Writeups
+- Proof of Concept (PoC) Documentation
+- Vulnerability Severity Assessment
 - Security Findings Documentation
-- Reporting Methodology
 - Executive Summary Writing
-- Risk Assessment Basics
+- Risk & Impact Assessment
 - Remediation Recommendations
 
+### Vulnerability Report Structure
+
+1. Vulnerability Title
+2. Vulnerability Description
+3. Affected Functionality
+4. Steps to Reproduce
+5. Evidence / Proof of Concept
+6. Security Impact
+7. Severity Assessment
+8. Remediation Recommendations
+
 ---
 
-# 📚 Current Focus
-- Web Application Security
-- API Security
-- Practical Labs & Writeups
-- Networking Review (CCNA)
-- SQL Fundamentals Review
-- Linux Fundamentals
-- Technical Documentation Skills
-Building strong Linux, Networking, HTTP, and Web Fundamentals before advanced vulnerability research.
+## 📚 9. Current Learning Focus
+
+My priorities are:
+
+1. SQL Injection
+2. Access Control
+3. Authentication
+4. Burp Suite Practical Skills
+5. HTTP/HTTPS Fundamentals
+6. SQL Fundamentals
+7. Linux & Networking Review
+8. Technical Documentation
+
+**Learning Strategy:** Focus on understanding each vulnerability, practicing it in labs, and documenting the findings before moving to the next topic.
+
 ---
 
-# 📝 Progress Tracking
+## 📝 10. Progress Tracking
 
-## ✅ Foundation Setup
+*Progress items are checked only when completed.*
+
+### ✅ Foundation Setup
 
 - [x] Created cybersecurity learning repository
-- [x] Defined long-term Web Application Security roadmap
-- [x] Set up GitHub portfolio structure
-- [x] Started documenting technical learning notes
-- [x] Preparing for practical Web Security training
+- [x] Defined Web Application Security learning roadmap
+- [x] Selected three primary vulnerability categories
+- [ ] Organized GitHub documentation structure
+- [ ] Completed foundation review
+
+### 🌐 Networking & HTTP Fundamentals
+
+- [ ] HTTP/HTTPS Fundamentals
+- [ ] Request & Response Analysis
+- [ ] HTTP Methods, Headers & Status Codes
+- [ ] Cookies & Sessions
+- [ ] Authentication vs. Authorization
+- [ ] TCP/IP, DNS & Ports
+- [ ] Wireshark Packet Analysis
+
+### 🐧 Linux Fundamentals
+
+- [ ] Linux File System & Commands
+- [ ] File Permissions & Ownership
+- [ ] Users & Groups
+- [ ] Process Management Basics
+- [ ] Linux Networking Commands
+- [ ] SSH Fundamentals
+- [ ] Basic Log Analysis
+
+### 💾 SQL Fundamentals
+
+- [ ] SELECT & WHERE
+- [ ] INSERT, UPDATE & DELETE
+- [ ] JOIN & UNION
+- [ ] Database Relationships
+- [ ] Database Authentication
+- [ ] Parameterized Queries
+
+### 🛠️ Burp Suite Fundamentals
+
+- [ ] Proxy & Intercept
+- [ ] HTTP History
+- [ ] Repeater
+- [ ] Intruder
+- [ ] Request Manipulation
+- [ ] Response Analysis
+
+### 🎯 SQL Injection Progress
+
+- [ ] SQL Injection Fundamentals
+- [ ] Error-Based SQL Injection
+- [ ] UNION-Based SQL Injection
+- [ ] Blind SQL Injection
+- [ ] Login Form SQL Injection
+- [ ] Complete 10–15 Labs
+- [ ] Write SQL Injection Report
+
+### 🔒 Access Control Progress
+
+- [ ] Access Control Fundamentals
+- [ ] Vertical Privilege Escalation
+- [ ] Horizontal Privilege Escalation
+- [ ] IDOR
+- [ ] Role & Permission Testing
+- [ ] Complete 10–15 Labs
+- [ ] Write Access Control Report
+
+### 🔑 Authentication Progress
+
+- [ ] Authentication Fundamentals
+- [ ] Username Enumeration
+- [ ] Brute-Force Protection
+- [ ] Authentication Bypass
+- [ ] Session Security
+- [ ] Password Reset Vulnerabilities
+- [ ] Complete 10–15 Labs
+- [ ] Write Authentication Report
+
+### 🧪 Practical Labs & Portfolio
+
+- [ ] First SQL Injection Lab
+- [ ] First Access Control Lab
+- [ ] First Authentication Lab
+- [ ] First Burp Suite Practical Report
+- [ ] Three Professional Vulnerability Reports
+- [ ] Organized GitHub Portfolio
 
 ---
 
-## 🌐 Networking & Web Fundamentals
+## 📅 11. Learning Timeline
 
-- [x] Reviewing Networking fundamentals (CCNA concepts)
-- [x] Started studying HTTP/HTTPS communication
-- [x] Understanding Request & Response lifecycle
-- [x] Studying Headers, Cookies, and Sessions
-- [x] Understanding Authentication Fundamentals
-- [x] Practicing Packet Analysis with Wireshark
-- [x] Strengthening TCP/IP and DNS Knowledge
+**Target: May 2027 | Study Time: 3 Hours Per Day**
 
----
+| Period | Main Focus | Learning Goal |
+|---|---|---|
+| December 2026 | HTTP, SQL, Linux & Burp Suite Basics | Strengthen technical foundations |
+| January 2027 | SQL Injection | Complete practical labs and report |
+| February 2027 | Access Control | Practice IDOR and privilege escalation |
+| March 2027 | Authentication | Practice login and session security testing |
+| April 2027 | Practical Review & Reporting | Complete portfolio and prepare for interviews |
+| May 2027 | LGMS Internship Goal | Be prepared for the internship opportunity |
 
-## 🐧 Linux Fundamentals
-
-- [x] Linux File System Basics
-- [x] File Permissions & Ownership
-- [x] Users & Groups Management
-- [x] SSH Fundamentals
-- [x] Process Management
-- [x] Package Management (APT)
-- [x] Log Analysis Basics
+Internship applications and interview preparation should begin before May, depending on available opportunities.
 
 ---
 
-## 🗂️ Git & GitHub
+## 🎯 12. Career Preparation Goals
 
-- [ ] Git Basics
-- [ ] Commit & Push Workflow
-- [ ] Markdown Documentation
-- [ ] GitHub Repository Management
-
----
-
-## 💾 SQL & Database Security
-
-- [ ] Reviewing SQL Fundamentals
-- [ ] Practicing Database Queries
-- [ ] Understanding Database Authentication
-- [ ] Learning SQL Injection Fundamentals
-- [ ] Studying Secure Database Interaction
+- Build a Professional Cybersecurity Portfolio
+- Develop Strong SQL Injection Testing Skills
+- Develop Strong Access Control Testing Skills
+- Develop Strong Authentication Testing Skills
+- Become Confident Using Burp Suite
+- Improve Practical Penetration Testing Methodology
+- Develop Professional Vulnerability Reporting Skills
+- Prepare for Technical Internship Interviews
+- Apply for a Web Application Penetration Testing Internship at LGMS Berhad
 
 ---
 
-## 🔐 Web Application Security Journey
+## 📈 Final Goal
 
-- [x] Burp Suite Fundamentals
-- [x] Web Request Manipulation
-- [ ] Cross-Site Scripting (XSS)
-- [x] Authentication Vulnerabilities
-- [ ] Session Vulnerabilities
-- [x] Access Control Vulnerabilities
-- [ ] API Security Fundamentals
-- [ ] OWASP Top 10 Review
-- [ ] Secure Coding Basics
+To become a capable **Junior Web Application Penetration Tester** with practical experience in SQL Injection, Access Control, Authentication, Burp Suite, Linux, Networking, and Technical Security Reporting.
 
----
+My immediate goal is to prepare for an internship opportunity at **LGMS Berhad in May 2027** by developing practical skills, documenting hands-on labs, and building a strong cybersecurity portfolio.
 
-## 🧪 Practical Learning & Labs
+Future learning will expand to other web and API security vulnerabilities after establishing confidence in these three core areas.
 
-- [x] Started Learning Through Hands-On Platforms
-- [ ] TryHackMe Web Fundamentals Labs
-- [x] PortSwigger Academy Labs
-- [x] First Web Security Writeup
-- [x] First Burp Suite Practical Report
-- [ ] First API Security Lab
-- [x] Building Practical GitHub Documentation
-
----
-
-## 🎯 Career Preparation Goals
-
-- [ ] Build a Professional Cybersecurity Portfolio
-- [ ] Improve Practical Penetration Testing Skills
-- [ ] Develop Professional Technical Documentation Skills
-- [ ] Learn Security Reporting Methodology
-- [ ] Prepare for Internship Interviews
-- [ ] Prepare for Future Internship Application at LGMS Berhad
-
----
-
-# 📈 Final Goal
-
-To become a skilled and professional Web Application Penetration Tester with strong practical and technical foundations in Web Security, API Security, Networking, Linux, and Security Assessment Methodologies.
-
----
-
-"Learning cybersecurity one step at a time."
+**"Learning cybersecurity one step at a time."**
